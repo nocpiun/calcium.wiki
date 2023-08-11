@@ -28,6 +28,8 @@ an array of operator:
 ["×", "-"]
 ```
 
+> In the source code, the two arrays don't store the value directly. Instead, they store tokens.
+
 It traverses the array of operator, then find the corresponding number by the index of the operator, so that it can calculate the value of the formula.
 
 Finally, it will return a number. In this example, it's `-860`.
