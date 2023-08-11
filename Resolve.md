@@ -6,6 +6,8 @@ When we finished inputting a formula, then pressed "Enter", the input box will g
 
 For example, we input
 
+$$3(8+5)-2\sin\frac{\pi}{6}$$
+
 ![image](https://github.com/nocpiun/calcium/assets/50199130/2fa22daf-cc0a-49de-8143-9eca1962849d)
 
 Then it'll generate
@@ -77,9 +79,7 @@ First, the compiler will transform the raw text into an array, then iterate thro
 
 For instance, see the formula:
 
-```
-35*(8-(26+7)+tan(pi/4))-20
-```
+$$35(8-(26+7)+\tan\frac{\pi}{4})-20$$
 
 It will be transformed into:
 
