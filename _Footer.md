@@ -1,0 +1,1 @@
+_Copyright &copy; 2023 NriotHrreion <[nriot233@gmail.com](mailto:nriot233@gmail.com)>_
