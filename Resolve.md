@@ -28,7 +28,7 @@ The so-called "resolving" actually means the tokenizing process. After generatin
 
 You can imagine a tree. The tree is the tokenized formula, and every branch of the tree is a token. In other words, dozens of tokens can make a formula.
 
-We have some types of token, and you can go to the file `src/types.tsx` to have a look:
+We have some types of token, and you can go to the file [`src/types.tsx`](https://github.com/nocpiun/calcium/blob/main/src/types.tsx) to have a look:
 
 - **Root Token**
 - **Void Token**
