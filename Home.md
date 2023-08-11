@@ -10,9 +10,8 @@ By NriotHrreion
 
 In the wiki, I'll briefly explain how calcium works.
 
-We can divide the whole system into 4 parts:
+We can divide the whole system into 3 parts:
 
 - [Input](./Input)
 - [Resolve](./Resolve)
 - [Calculate](./Calculate)
-- [Output](./Output)
