@@ -7,8 +7,8 @@ First, it will look through the tokens, extract some important details of the fo
 Next, it iterates through the array of operator for 3 times.
 
 - The first time is to calculate the **logical operator**.
-- The second time is for **multiplying** and **dividing**.
-- The third time is for **adding** and **subbing**.
+- The second time is for **multiplying** & **dividing**.
+- The third time is for **adding** & **subbing**.
 
 Let's continue taking the formula for example:
 
