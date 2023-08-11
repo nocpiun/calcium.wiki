@@ -29,6 +29,11 @@ an array of operator:
 ```
 
 > In the source code, the two arrays don't store the value directly. Instead, they store tokens.
+> ```ts
+> var numbers: List<NumberToken> = new List();
+> var operators: List<OperatorToken> = new List();
+> ```
+> [`src/compiler/Formula.tsx`](https://github.com/nocpiun/calcium/blob/main/src/compiler/Formula.tsx)
 
 It traverses the array of operator, then find the corresponding number by the index of the operator, so that it can calculate the value of the formula.
 
