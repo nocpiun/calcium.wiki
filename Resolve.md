@@ -22,7 +22,7 @@ We name it "raw text".
 
 ## Tokenize
 
-The so-called "resolving" actually means the tokenizing process. After generating the raw text, the input box will send it to the compiler to do tokenizing.
+The so-called _**Resolving**_ actually means the tokenizing process. After generating the raw text, the input box will send it to the compiler to do tokenizing.
 
 ### What is token?
 
@@ -71,7 +71,7 @@ or a bracket token:
 }
 ```
 
-As you can see, the tokens are nestable. And this is why I say the tokens are like a tree.
+As you can see, the tokens are _nestable_. And this is why I say the tokens are like a tree.
 
 ### How does the compiler do tokenizing?
 
