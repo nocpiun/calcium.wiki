@@ -142,7 +142,7 @@ It will be transformed into:
                 },
                 {
                     type: "function",
-                    func: (x) => Math.sin(x),
+                    func: (x) => Math.tan(x),
                     param: [
                         {
                             type: "root",
