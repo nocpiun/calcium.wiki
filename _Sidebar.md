@@ -5,3 +5,4 @@ Click to read:
 - [Input](./Input)
 - [Resolve](./Resolve)
 - [Calculate](./Calculate)
+- [Manual](./Manual)
