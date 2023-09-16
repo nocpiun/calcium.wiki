@@ -12,7 +12,7 @@ Calcium supports a range of basical calculation, including one with brackets and
 
 ![https://blog.nin.red/img/img13.png](https://blog.nin.red/img/img13.png)
 
-Of course, you can input not only by clicking buttons on the inputting board, but also by pressing keys on your keyboard.
+Of course, you can input not only by the inputting board, but also by pressing keys on your keyboard.
 
 ## Variable Storing
 
@@ -73,3 +73,57 @@ In the left side of the inputting board, you can find all the functions that Cal
 |$\text{nPr}$|nPr Function|`f(n,r)`|
 |$\text{nCr}$|nCr Function|`f(n,r)`|
 |$\text{rand}$|Random Value|`f(min,max)`|
+
+You can input a function simply by inputting its name.
+
+Also, you can click on the "Functions" button in the status bar to see the currently supported functions.
+
+![https://blog.nin.red/img/img17.png](https://blog.nin.red/img/img17.png)
+
+## Professional
+
+Calcium supports some professional calculations, such as **Sum** or **Integral**. For this type of calculations, you're not able to input it by keyboard. Instead, you can only input it by the inputting board.
+
+For instance, inputting
+
+$$\sum^{100}_{i=0}$$
+
+![https://blog.nin.red/img/img18.png](https://blog.nin.red/img/img18.png)
+
+The following table is the professional features that Calcium supports.
+
+|Feature|Name|
+|:---:|:---:|
+|$$\sum^{n}_{i=m} k$$|Sum|
+|$$\int_{a}^{b} f(x) dx$$|Integral|
+|$$\prod^{n}_{i=m} k$$|Product|
+
+## Function Image
+
+Switch to the function image mode by clicking on the function icon in the sidebar, then you can see a large $xOy$ coordinates.
+
+![https://blog.nin.red/img/img19.png](https://blog.nin.red/img/img19.png)
+
+Next, you can input a function and start to draw an image.
+
+![https://blog.nin.red/img/img20.png](https://blog.nin.red/img/img20.png)
+
+You can drag or zoom in / out the image with your mouse, or reload the whole coordinates by clicking the "Reload" button in the status bar.
+
+![https://blog.nin.red/img/img21.png](https://blog.nin.red/img/img21.png)
+
+## Programming Mode
+
+You can switch to this mode through the sidebar. In this mode, you can do calculations in different number systems (**hex**, **dec**, **oct**, **bin**).
+
+![https://blog.nin.red/img/img22.png](https://blog.nin.red/img/img22.png)
+
+It also supports logical calculations and bit shifting calculations.
+
+## Mobile Clients
+
+While Calcium supports the PC browser, it also supports the mobile clients. You can directly access Calcium with Chrome or Edge on your phone.
+
+Due to many limits on mobile clients, Calcium cut off some features in mobile mode.
+
+![https://blog.nin.red/img/img23.jpg](https://blog.nin.red/img/img23.jpg)
