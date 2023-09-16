@@ -37,39 +37,39 @@ Also, you can click on the "Variable" button in the status bar to see the variab
 In the left side of the inputting board, you can find all the functions that Calcium supports. The following table is the functions and its corresponding usage.
 
 |Function|Name|Usage|
-|---|---|---|
-|$\sin$|正弦|`f(x)`|
-|$\cos$|余弦|`f(x)`|
-|$\tan$|正切|`f(x)`|
-|$\cot$|余切|`f(x)`|
-|$\sec$|正割|`f(x)`|
-|$\csc$|余割|`f(x)`|
-|$\sin^{-1}$|反正弦|`f(x)`|
-|$\cos^{-1}$|反余弦|`f(x)`|
-|$\tan^{-1}$|反正切|`f(x)`|
-|$\sinh$|双曲正弦|`f(x)`|
-|$\cosh$|双曲余弦|`f(x)`|
-|$\tanh$|双曲正切|`f(x)`|
-|$\coth$|双曲余切|`f(x)`|
-|$\text{sech}$|双曲正割|`f(x)`|
-|$\text{csch}$|双曲余割|`f(x)`|
-|$\ln$|自然对数|`f(x)`|
-|$\lg$|常用对数|`f(x)`|
-|$\log_{2}$|以2为底的对数|`f(x)`|
-|$\exp$|指数函数|`f(x)`|
-|$\text{stdev}$|标准差|`f(a,b,c,...)`|
-|$\text{var}$|方差|`f(a,b,c,...)`|
-|$\text{stdevp}$|标准偏差|`f(a,b,c,...)`|
-|$\deg$|弧度转角度|`f(rad)`|
-|$\text{rad}$|角度转弧度|`f(deg)`|
-|$\min$|最小值|`f(a,b,c,...)`|
-|$\max$|最大值|`f(a,b,c,...)`|
-|$\text{median}$|中位数|`f(a,b,c,...)`|
-|$\text{count}$|数量|`f(a,b,c,...)`|
-|$\text{total}$|总和|`f(a,b,c,...)`|
-|$\text{mean}$|平均值|`f(a,b,c,...)`|
-|$\text{floor}$|向下取整|`f(x)`|
-|$\text{round}$|四舍五入|`f(x)`|
-|$\text{nPr}$|排列|`f(n,r)`|
-|$\text{nCr}$|组合|`f(n,r)`|
-|$\text{rand}$|随机数|`f(min,max)`|
+|:---:|:---:|---|
+|$\sin$|Sine|`f(x)`|
+|$\cos$|Cosine|`f(x)`|
+|$\tan$|Tangent|`f(x)`|
+|$\cot$|Cotangent|`f(x)`|
+|$\sec$|Secant|`f(x)`|
+|$\csc$|Cosecant|`f(x)`|
+|$\sin^{-1}$|Inverse Sine|`f(x)`|
+|$\cos^{-1}$|Inverse Cosine|`f(x)`|
+|$\tan^{-1}$|Inverse Tangent|`f(x)`|
+|$\sinh$|Hyperbolic Sine|`f(x)`|
+|$\cosh$|Hyperbolic Cosine|`f(x)`|
+|$\tanh$|Hyperbolic Tangent|`f(x)`|
+|$\coth$|Hyperbolic Cotangent|`f(x)`|
+|$\text{sech}$|Hyperbolic Secant|`f(x)`|
+|$\text{csch}$|Hyperbolic Cosecant|`f(x)`|
+|$\ln$|Natural Logarithm|`f(x)`|
+|$\lg$|Common Logarithm|`f(x)`|
+|$\log_{2}$|Binary Logarithm|`f(x)`|
+|$\exp$|Exponential Function|`f(x)`|
+|$\text{stdev}$|Standard Deviation|`f(a,b,c,...)`|
+|$\text{var}$|Variance|`f(a,b,c,...)`|
+|$\text{stdevp}$|Standard Deviation P|`f(a,b,c,...)`|
+|$\deg$|Radians to Degrees|`f(rad)`|
+|$\text{rad}$|Degrees to Radians|`f(deg)`|
+|$\min$|Minimum Value|`f(a,b,c,...)`|
+|$\max$|Maximum Value|`f(a,b,c,...)`|
+|$\text{median}$|Median|`f(a,b,c,...)`|
+|$\text{count}$|Length of Array|`f(a,b,c,...)`|
+|$\text{total}$|Sum of Array|`f(a,b,c,...)`|
+|$\text{mean}$|Mean|`f(a,b,c,...)`|
+|$\text{floor}$|Floor Function|`f(x)`|
+|$\text{round}$|Round Function|`f(x)`|
+|$\text{nPr}$|nPr Function|`f(n,r)`|
+|$\text{nCr}$|nCr Function|`f(n,r)`|
+|$\text{rand}$|Random Value|`f(min,max)`|
