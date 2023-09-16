@@ -15,3 +15,7 @@ We can divide the whole system into 3 parts:
 - [Input](./Input)
 - [Resolve](./Resolve)
 - [Calculate](./Calculate)
+
+If you're looking for the manual, here is it:
+
+- [Manual](./Manual)
