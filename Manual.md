@@ -126,4 +126,4 @@ While Calcium supports the PC browser, it also supports the mobile clients. You 
 
 Due to many limits on mobile clients, Calcium cut off some features in mobile mode.
 
-![https://blog.nin.red/img/img23.jpg](https://blog.nin.red/img/img23.jpg)
+<img src="https://blog.nin.red/img/img23.jpg" width="300">
