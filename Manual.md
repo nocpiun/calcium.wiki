@@ -55,7 +55,7 @@ In the left side of the inputting board, you can find all the functions that Cal
 |$\text{csch}$|Hyperbolic Cosecant|`f(x)`|
 |$\ln$|Natural Logarithm|`f(x)`|
 |$\lg$|Common Logarithm|`f(x)`|
-|$\log_{2}$|Binary Logarithm|`f(x)`|
+|$\log_{n}$|Logarithm|`f(n,x)`|
 |$\exp$|Exponential Function|`f(x)`|
 |$\text{stdev}$|Standard Deviation|`f(a,b,c,...)`|
 |$\text{var}$|Variance|`f(a,b,c,...)`|
