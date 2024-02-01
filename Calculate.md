@@ -1,6 +1,6 @@
 # Calculate
 
-After tokenizing the formula, the tokens will be put into the `Formula` class to calculate. You can have a look to [`src/compiler/Formula.tsx`](https://github.com/nocpiun/calcium/blob/main/src/compiler/Formula.tsx).
+After tokenizing the formula, the tokens will be put into the `Formula` class to calculate. You can have a look to [`src/compiler/Evaluator.ts`](https://github.com/nocpiun/calcium/blob/main/src/compiler/Evaluator.ts).
 
 First, it will look through the tokens, extract some important details of the formula, such as the numbers and the operators, and calculate the value inside brackets and the value of functions. And then put these further details into some arrays.
 
@@ -33,7 +33,7 @@ an array of operator:
 > var numbers: List<NumberToken> = new List();
 > var operators: List<OperatorToken> = new List();
 > ```
-> [`src/compiler/Formula.tsx`](https://github.com/nocpiun/calcium/blob/main/src/compiler/Formula.tsx)
+> [`src/compiler/Evaluator.ts`](https://github.com/nocpiun/calcium/blob/main/src/compiler/Evaluator.ts)
 
 It traverses the array of operator, then find the corresponding number by the index of the operator, so that it can calculate the value of the formula.
 
