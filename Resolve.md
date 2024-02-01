@@ -37,12 +37,14 @@ export enum TokenType {
 ```
 
 - **Root Token**
-- **Void Token**
 - **Number Token**
 - **Operator Token**
 - **Bracket Token**
 - **Absolute Value Token**
 - **Function Token**
+- **Sum Token**
+- **Product Token**
+- **Variable Token**
 
 Then we can know, each token tells the compiler which role the element the token represents plays in the formula. And it'll become easier for compiler to calculate it.
 
