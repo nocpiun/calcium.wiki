@@ -4,7 +4,7 @@ Enter **[calcium.js.org](https://calcium.js.org)**, then you can see a large bla
 
 We can click the buttons below the input box to enter numbers, operators or symbols. Each button has two symbols: One is for displaying, another is for inputting. For example, when we click on `log_2 a` button, though it has an `a` on the button, we won't really input the `a` exactly. Instead, we input `log_2(...)` as a function.
 
-Take a look into the file [`src/components/general/Input.tsx`](https://github.com/nocpiun/calcium/blob/main/src/components/general/Input.tsx), we can see the button components has `symbol` and `inputValue` props. `symbol` is for displaying, `inputValue` is for inputting.
+Take a look into the file [`src/views/general/Input.tsx`](https://github.com/nocpiun/calcium/blob/main/src/views/general/Input.tsx), we can see the button components has `symbol` and `inputValue` props. `symbol` is for displaying, `inputValue` is for inputting.
 
 ```tsx
 <InputButton symbol="\log_2{a}" inputValue="\log_2(" grow={1}/>
