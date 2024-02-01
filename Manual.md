@@ -2,7 +2,7 @@
 
 ## Begin to Use
 
-You can go to [calcium.js.org](https://calcium.js.org) to access Calcium.
+You can go to **[calcium.js.org](https://calcium.js.org)** to access Calcium.
 
 > Thanks [js.org](https://js.org) for providing the subdomain.
 
