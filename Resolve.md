@@ -28,11 +28,11 @@ The so-called _**Resolving**_ actually means the tokenizing process. After gener
 
 You can imagine a tree. The tree is the tokenized formula, and every branch of the tree is a token. In other words, dozens of tokens can make a formula.
 
-We have some types of token, and you can go to the file [`src/compiler/token/Token.tsx`](https://github.com/nocpiun/calcium/blob/main/src/compiler/token/Token.tsx) to have a look:
+We have some types of token, and you can go to the file [`src/compiler/token/Token.ts`](https://github.com/nocpiun/calcium/blob/main/src/compiler/token/Token.ts) to have a look:
 
 ```tsx
 export enum TokenType {
-    ROOT, VOID, NUMBER, OPERATOR, BRACKET, ABS, FUNCTION
+    ROOT, NUMBER, OPERATOR, BRACKET, ABS, FUNCTION, SIGMA, INT, PROD, VARIABLE
 }
 ```
 
