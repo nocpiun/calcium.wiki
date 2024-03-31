@@ -70,8 +70,8 @@ In the left side of the inputting board, you can find all the functions that Cal
 |$\text{mean}$|Mean|`f(a,b,c,...)`|
 |$\text{floor}$|Floor Function|`f(x)`|
 |$\text{round}$|Round Function|`f(x)`|
-|$\text{nPr}$|nPr Function|`f(n,r)`|
-|$\text{nCr}$|nCr Function|`f(n,r)`|
+|$\text{nAr}$|Permutation|`f(n,r)`|
+|$\text{nCr}$|Combination|`f(n,r)`|
 |$\text{rand}$|Random Value|`f(min,max)`|
 
 You can input a function simply by inputting its name.
@@ -98,6 +98,20 @@ The following table is the professional features that Calcium supports.
 |$$\int_{a}^{b} f(x) dx$$|Integral|
 |$$\prod^{n}_{i=m} k$$|Product|
 
+#### Standard Atomic Weight Querying & Inputting
+
+You can click the $M$ button in the inputting board to open the Standard Atomic Weight inputting dialog.
+
+![image](https://github.com/nocpiun/calcium/assets/50199130/d737449d-eb12-48dd-a579-7af807822397)
+
+![image](https://github.com/nocpiun/calcium/assets/50199130/4ec1482e-57a7-4c0a-95e6-ab8f2ddc1af1)
+
+For example, you are now going to input the weight of $H_2SO_4$. Just click on the corresponding button like this:
+
+![image](https://github.com/nocpiun/calcium/assets/50199130/3eeeeb40-8188-4905-bf3e-7703f1eba1d1)
+
+Then click the "Input" button, and the number `98` will be inputted to the calculator.
+
 ## Function Image
 
 Switch to the function image mode by clicking on the function icon in the sidebar, then you can see a large $xOy$ coordinates.
@@ -111,6 +125,8 @@ Next, you can input a function and start to draw an image.
 You can drag or zoom in / out the image with your mouse, or reload the whole coordinates by clicking the "Reload" button in the status bar.
 
 ![https://blog.nin.red/img/img21.png](https://blog.nin.red/img/img21.png)
+
+If necessary, you can switch the whole graphing canvas into [polar coordinates](https://en.wikipedia.org/wiki/Polar_coordinate_system) mode by clicking the corresponding button in the status bar.
 
 ## Programming Mode
 
