@@ -1,6 +1,6 @@
 # Manual
 
-## Begin to Use
+## To Begin with
 
 You can go to **[calcium.js.org](https://calcium.js.org)** to access Calcium.
 
