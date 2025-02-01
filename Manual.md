@@ -10,7 +10,7 @@ You can go to **[calcium.js.org](https://calcium.js.org)** to access Calcium.
 
 Calcium supports a range of basical calculation, including one with brackets and one with functions. On this large inputting board, you can see all the functions it supports.
 
-![https://blog.nin.red/img/img13.png](https://blog.nin.red/img/img13.png)
+![https://nocp.space/static/blog/img13.png](https://nocp.space/static/blog/img13.png)
 
 Of course, you can input not only by the inputting board, but also by pressing keys on your keyboard.
 
@@ -20,17 +20,17 @@ On the inputting board, you can see there's a part which has a bunch of letters.
 
 You can store a variable just by inputting a formula like `a=5`:
 
-![https://blog.nin.red/img/img14.png](https://blog.nin.red/img/img14.png)
+![https://nocp.space/static/blog/img14.png](https://nocp.space/static/blog/img14.png)
 
 Calcium also supports Greek alphabet, and you can input it by inputting its name. For example, `alpha` will be transformed to `α`; `beta` will be transformed to `β`. As mentioned before, constant symbols, like `π`, are not allowed to store a variable.
 
 Next, you can use the letter, which has stored a variable, to replace the number in the formula.
 
-![https://blog.nin.red/img/img15.png](https://blog.nin.red/img/img15.png)
+![https://nocp.space/static/blog/img15.png](https://nocp.space/static/blog/img15.png)
 
 Also, you can click on the "Variable" button in the status bar to see the variables stored.
 
-![https://blog.nin.red/img/img16.png](https://blog.nin.red/img/img16.png)
+![https://nocp.space/static/blog/img16.png](https://nocp.space/static/blog/img16.png)
 
 ## Functions
 
@@ -78,7 +78,7 @@ You can input a function simply by inputting its name.
 
 Also, you can click on the "Functions" button in the status bar to see the currently supported functions.
 
-![https://blog.nin.red/img/img17.png](https://blog.nin.red/img/img17.png)
+![https://nocp.space/static/blog/img17.png](https://nocp.space/static/blog/img17.png)
 
 ## Professional
 
@@ -88,7 +88,7 @@ For instance, inputting
 
 $$\sum^{100}_{i=0}$$
 
-![https://blog.nin.red/img/img18.png](https://blog.nin.red/img/img18.png)
+![https://nocp.space/static/blog/img18.png](https://nocp.space/static/blog/img18.png)
 
 The following table is the professional features that Calcium supports.
 
@@ -116,15 +116,15 @@ Then click the "Input" button, and the number `98` will be inputted to the calcu
 
 Switch to the function image mode by clicking on the function icon in the sidebar, then you can see a large $xOy$ coordinates.
 
-![https://blog.nin.red/img/img19.png](https://blog.nin.red/img/img19.png)
+![https://nocp.space/static/blog/img19.png](https://nocp.space/static/blog/img19.png)
 
 Next, you can input a function and start to draw an image.
 
-![https://blog.nin.red/img/img20.png](https://blog.nin.red/img/img20.png)
+![https://nocp.space/static/blog/img20.png](https://nocp.space/static/blog/img20.png)
 
 You can drag or zoom in / out the image with your mouse, or reload the whole coordinates by clicking the "Reload" button in the status bar.
 
-![https://blog.nin.red/img/img21.png](https://blog.nin.red/img/img21.png)
+![https://nocp.space/static/blog/img21.png](https://nocp.space/static/blog/img21.png)
 
 If necessary, you can switch the whole graphing canvas into [polar coordinates](https://en.wikipedia.org/wiki/Polar_coordinate_system) mode by clicking the corresponding button in the status bar.
 
@@ -132,7 +132,7 @@ If necessary, you can switch the whole graphing canvas into [polar coordinates](
 
 You can switch to this mode through the sidebar. In this mode, you can do calculations in different number systems (**hex**, **dec**, **oct**, **bin**).
 
-![https://blog.nin.red/img/img22.png](https://blog.nin.red/img/img22.png)
+![https://nocp.space/static/blog/img22.png](https://nocp.space/static/blog/img22.png)
 
 It also supports logical calculations and bit shifting calculations.
 
@@ -142,4 +142,4 @@ While Calcium supports the PC browser, it also supports the mobile clients. You 
 
 Due to many limits on mobile clients, Calcium cut off some features in mobile mode.
 
-<img src="https://blog.nin.red/img/img23.jpg" width="300">
+<img src="https://nocp.space/static/blog/img23.jpg" width="300">
